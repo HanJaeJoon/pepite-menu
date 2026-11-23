@@ -17,7 +17,7 @@ data/*.json 의 내용으로 docx 메뉴판을 생성한다.
   - 실행:  python build.py           (docx 생성)
           python build.py --debug   (표 테두리를 보이게 해서 배치 확인)
 """
-import json, os, sys
+import json, os, re, sys
 
 import docx
 from docx.shared import Pt, Cm, RGBColor
@@ -486,9 +486,9 @@ def build_course(key, out_name, item_gap=0):
         elif ln in ('or', 'and'):
             # 'and' 는 식전빵과 비프타르타르 사이 간격/연결 표시 (2026-08-17 요청)
             put(ln, 8, color=STYLE['gray'], before=1, after=1)
-        elif ln.startswith('98,000'):
+        elif re.match(r'[\d,]+ for ', ln):
             put(ln, 16, font=STYLE['font_head'], before=20, after=2)
-        elif ln.startswith('(1인기준'):
+        elif ln.startswith('(1인'):
             put(ln, 9, color=STYLE['gray'])
         elif ln.startswith('(') or ln.startswith('Pre-meal') or ln.startswith('(Add'):
             put(ln, 6, color=STYLE['gray'], after=1)
@@ -679,4 +679,5 @@ if __name__ == '__main__':
     build_course('course', '페피트 런치 코스메뉴.docx')
     # 섹션 헤더 없이 7코스만 있어 A5 한 장을 채우도록 간격을 넓힌다
     build_course('tasting', '페피트 청담 테이스팅 코스 메뉴판.docx', item_gap=30)
+    build_course('sharing', '페피트 셰어링 디너 코스메뉴.docx')
     build_whisky('페피트 위스키 메뉴판.docx')
