@@ -133,14 +133,16 @@ PAGES = {
     # 2026-10-27 요청: 섹션은 페이지 중간에서 시작하지 않고 항상 새 페이지 맨
     # 위에서 시작한다 (섹션당 2페이지, 6페이지 유지). 그래서 화이트/레드 페이지는
     # item_gap 을 기본 16 보다 좁혔다.
+    # 2026-11-23: 인쇄본을 1, 6페이지만 다시 뽑도록 추가 항목을 해당 페이지 안에서
+    # 흡수했다 (1페이지 11종, 6페이지 논알콜 3종). 2~5페이지는 그대로 둘 것.
     'wine': [
-        {'sections': [('WHITE WINE', 0, 10)], 'item_gap': 10},
-        {'sections': [('WHITE WINE', 10, None, False)], 'item_gap': 14},
+        {'sections': [('WHITE WINE', 0, 11)], 'item_gap': 4},
+        {'sections': [('WHITE WINE', 11, None, False)], 'item_gap': 14},
         {'sections': [('RED WINE', 0, 9)], 'item_gap': 14},
         {'sections': [('RED WINE', 9, None, False)], 'item_gap': 14},
         {'sections': [('SPARKLING WINE', 0, 6)], 'item_gap': 50},
         {'sections': [('SPARKLING WINE', 6, None, False), 'NON-ALCOHOLIC', 'HOUSE WINE'],
-         'item_gap': 36},
+         'item_gap': 14},
     ],
 }
 
