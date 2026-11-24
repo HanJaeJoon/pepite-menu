@@ -135,14 +135,16 @@ PAGES = {
     # item_gap 을 기본 16 보다 좁혔다.
     # 2026-11-23: 인쇄본을 1, 6페이지만 다시 뽑도록 추가 항목을 해당 페이지 안에서
     # 흡수했다 (1페이지 11종, 6페이지 논알콜 3종). 2~5페이지는 그대로 둘 것.
+    # 2026-11-24: 11-17 인쇄본 모양을 최대한 유지하라는 요청으로 추가 4종 설명을
+    # 한 줄로 줄이고 간격은 넘치지 않는 최대값(1페이지 6, 6페이지 20)으로 맞췄다.
     'wine': [
-        {'sections': [('WHITE WINE', 0, 11)], 'item_gap': 4},
+        {'sections': [('WHITE WINE', 0, 11)], 'item_gap': 6},
         {'sections': [('WHITE WINE', 11, None, False)], 'item_gap': 14},
         {'sections': [('RED WINE', 0, 9)], 'item_gap': 14},
         {'sections': [('RED WINE', 9, None, False)], 'item_gap': 14},
         {'sections': [('SPARKLING WINE', 0, 6)], 'item_gap': 50},
         {'sections': [('SPARKLING WINE', 6, None, False), 'NON-ALCOHOLIC', 'HOUSE WINE'],
-         'item_gap': 14},
+         'item_gap': 20},
     ],
 }
 

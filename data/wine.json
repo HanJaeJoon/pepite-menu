@@ -33,8 +33,8 @@
           "eng": "Delouvier Bourgogne Chardonnay",
           "price": "80.",
           "region": "프랑스 > 부르고뉴 | 샤르도네 100%",
-          "desc_kor": "흰 꽃과 미네랄 향에 잘 익은 흰 복숭아 풍미가 이어지는 부르고뉴 샤르도네. 배와 감귤류의 깔끔한 맛과 오래 남는 꽃 향의 여운이 돋보이는 와인.",
-          "desc_eng": "A Burgundy Chardonnay with white flower and mineral aromas leading to ripe white peach, clean and precise on the palate with pear and citrus, and a long floral finish."
+          "desc_kor": "흰 꽃과 미네랄 향에 흰 복숭아 풍미가 이어지는 깔끔한 부르고뉴 샤르도네.",
+          "desc_eng": "A clean Burgundy Chardonnay with white flower, mineral and ripe white peach notes."
         },
         {
           "kor": "도멘 장크리스토프 만다르 뚜렌 소비뇽 블랑",
@@ -424,24 +424,24 @@
           "eng": "Pierre Zéro Merlot (Non-Alcoholic)",
           "price": "65.",
           "region": "프랑스 | 메를로 100%",
-          "desc_kor": "밝은 루비 컬러에 붉은 과일의 신선한 아로마가 피어나는 무알콜 레드 와인. 경쾌하고 산뜻한 맛이 돋보인다.",
-          "desc_eng": "A non-alcoholic red wine with gentle red fruit aromas, showing freshness, youthfulness and balance on the palate."
+          "desc_kor": "붉은 과일 향이 신선하게 피어나는 산뜻한 무알콜 레드 와인.",
+          "desc_eng": "A fresh non-alcoholic red wine with gentle red fruit aromas."
         },
         {
           "kor": "피에르 샤방 샤르도네 논알콜",
           "eng": "Pierre Zéro Chardonnay (Non-Alcoholic)",
           "price": "65.",
           "region": "프랑스 | 샤르도네 100%",
-          "desc_kor": "열대 과일과 복숭아, 리치, 꽃 아로마가 어우러진 무알콜 화이트 와인. 깨끗하고 신선한 맛이 과일 본연의 풍미를 살린다.",
-          "desc_eng": "A non-alcoholic white wine with aromas of tropical fruit, peach, lychee and flowers, fruity on the palate and balanced by delicate freshness."
+          "desc_kor": "열대 과일과 복숭아, 꽃 향이 어우러진 신선한 무알콜 화이트 와인.",
+          "desc_eng": "A fresh non-alcoholic white wine with tropical fruit, peach and floral aromas."
         },
         {
           "kor": "피에르 샤방 시그니처 논알콜 (스파클링)",
           "eng": "Pierre Zéro Signature Chardonnay (Sparkling / Non-Alcoholic)",
           "price": "70.",
           "region": "프랑스 | 샤르도네 100%",
-          "desc_kor": "섬세하고 우아한 향에 미네랄 터치, 시트러스와 사과 풍미가 이어지는 무알콜 스파클링 와인. 깔끔한 맛과 신선함이 돋보인다.",
-          "desc_eng": "A non-alcoholic sparkling wine with fine, delicate bubbles and aromas of minerals, brioche, citrus and apple, pure and elegant on the palate."
+          "desc_kor": "섬세한 버블에 시트러스와 사과 풍미가 이어지는 무알콜 스파클링 와인.",
+          "desc_eng": "A non-alcoholic sparkling wine with delicate bubbles, citrus and apple notes."
         }
       ]
     },
@@ -449,7 +449,7 @@
       "name": "HOUSE WINE",
       "items": [
         {
-          "kor": "레드 / 화이트 와인",
+          "kor": "레드/화이트",
           "eng": "",
           "price": "15.",
           "desc_kor": "",
