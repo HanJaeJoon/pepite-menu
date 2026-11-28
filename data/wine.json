@@ -8,7 +8,7 @@
           "kor": "제나토 소아베 클라시코",
           "eng": "Zenato Soave Classico",
           "price": "70.",
-          "region": "이탈리아 > 베네토 > 소아베 클라시코 | 가르가네가 70%, 샤르도네 30%",
+          "region": "이탈리아 > 베네토 > 소아베 클라시코 | 가르가네가70%, 샤르도네30%",
           "desc_kor": "사과와 노란 자두, 복숭아의 신선한 과실향이 크리스피한 산도와 어우러지며, 경쾌하고 생기 있는 풍미의 와인.",
           "desc_eng": "Fresh aromas of apple, yellow plum, and peach with crisp acidity, offering a lively finish."
         },
@@ -16,7 +16,7 @@
           "kor": "올드 소울 샤르도네",
           "eng": "Old Soul Chardonnay",
           "price": "75.",
-          "region": "미국 > 캘리포니아 > 로다이 | 샤르도네 95%, 소비뇽 블랑 5%",
+          "region": "미국 > 캘리포니아 > 로다이 | 샤르도네95%, 소비뇽 블랑5%",
           "desc_kor": "열대 과일과 바닐라 노트가 부드럽게 펼쳐지며, 오크 숙성이 부드럽고 고급스러운 마무리를 선사하는 와인.",
           "desc_eng": "A wine where tropical fruit and vanilla notes unfold smoothly, with oak aging delivering a soft and elegant finish."
         },
@@ -32,7 +32,7 @@
           "kor": "드루비에 부르고뉴 샤르도네",
           "eng": "Delouvier Bourgogne Chardonnay",
           "price": "80.",
-          "region": "프랑스 > 부르고뉴 | 샤르도네 100%",
+          "region": "프랑스 > 부르고뉴 | 샤르도네100%",
           "desc_kor": "흰 꽃과 미네랄 향에 흰 복숭아 풍미가 이어지는 깔끔한 부르고뉴 샤르도네.",
           "desc_eng": "A clean Burgundy Chardonnay with white flower, mineral and ripe white peach notes."
         },
@@ -64,7 +64,7 @@
           "kor": "도멘 콜로트 부르고뉴 블랑",
           "eng": "Domaine Collotte Bourgogne Blanc",
           "price": "100.",
-          "region": "프랑스 > 부르고뉴 막사네 & 픽상> 샤르도네100%",
+          "region": "프랑스 > 부르고뉴 > 막사네 & 픽상 | 샤르도네100%",
           "desc_kor": "잘 익은 백도와 시트러스의 신선한 향, 산뜻한 산미와 미네랄감이 어우러진 부르고뉴 스타일 화이트 와인.",
           "desc_eng": "Fresh Burgundy white wine with ripe peach and citrus aromas, lively acidity, and a touch of minerality."
         },
@@ -88,8 +88,8 @@
           "kor": "슈엔하이츠 리즐링 \"헤렌헤벤\"",
           "eng": "Schoenheitz Riesling \"Herrenheven\"",
           "price": "120.",
-          "region": "독일 > 바덴 헤렌헤벤 | 리슬링100%",
-          "desc_kor": "은은한 꽃향기와 잘 익은 감귤류 아로마, 생동감 있는 산미와 미네랄이 조화를 이루는 우아한 리슬링.",
+          "region": "독일 > 바덴 헤렌헤벤 | 리즐링100%",
+          "desc_kor": "은은한 꽃향기와 잘 익은 감귤류 아로마, 생동감 있는 산미와 미네랄이 조화를 이루는 우아한 리즐링.",
           "desc_eng": "Elegant Riesling with subtle floral notes, ripe citrus aromas, lively acidity, and a mineral finish."
         },
         {
@@ -128,7 +128,7 @@
           "kor": "도멘 프랑수아 럼프 지브리 빌라쥐 블랑 떼프 데 쉐네브",
           "eng": "Domaine François Lumpp Givry Blanc Teppe des Chêneves",
           "price": "180.",
-          "region": "프랑스 > 브루고뉴 > 지브리 마을 | 샤르도네 100%",
+          "region": "프랑스 > 부르고뉴 > 지브리 마을 | 샤르도네100%",
           "desc_kor": "떼프 데 쉐네브 포도밭의 샤르도네로 만들어진 화이트 와인으로 샤르도네의 고소한 뉘앙스 그리고 2022 빈티지의 집중도 있는 과실감이 잘 표현된 화이트 와인.",
           "desc_eng": "A white wine made from Chardonnay grapes from the Teppe des Chêneves vineyard, which beautifully captures the nutty nuances of Chardonnay and the concentrated fruitiness of the 2022 vintage."
         },
@@ -160,7 +160,7 @@
           "kor": "도멘 패트릭 자비에 꼬르똥 샤를마뉴 그랑 크뤼",
           "eng": "Domaine Patrick Javillier Corton-Charlemagne Grand Cru",
           "price": "1,000.",
-          "region": "프랑스 > 부르고뉴 > 코트 드 본 | 샤르도네100%",
+          "region": "프랑스 > 부르고뉴 > 꼬뜨 드 본 | 샤르도네100%",
           "desc_kor": "싱그러운 사과 & 살구, 고소한 헤이즐넛 & 월넛 아로마와 풍부한 질감 그리고 끊임없이 이어지는 산도를 잘 표현한 와인.",
           "desc_eng": "A wine expressing crisp apple and apricot alongside nutty hazelnut and walnut aromas, with a rich texture and a seamlessly persistent acidity."
         }
@@ -189,7 +189,7 @@
           "kor": "도멘 파스칼 잔비에 꼬또 뒤 루아르 \"뀌베 뒤 호지에\"",
           "eng": "Pascal Janvier Coteaux du Loir Rouge \"Cuvée du Rosier\"",
           "price": "90.",
-          "region": "프랑스 > 루아르 > 꼬또 뒤 루아르 | 피노 도니스 100%",
+          "region": "프랑스 > 루아르 > 꼬또 뒤 루아르 | 피노 도니스100%",
           "desc_kor": "붉은 베리와 장미, 흰 후추 향이 어우러진 가볍고 향긋한 피노 도니스. 산뜻한 산미와 미네랄, 허브 뉘앙스가 돋보이는 루아르 레드 와인.",
           "desc_eng": "A light, fragrant Pineau d'Aunis with red berry, rose, and white pepper aromas, lifted by fresh acidity and mineral, herbal notes."
         },
@@ -205,7 +205,7 @@
           "kor": "빌라 안티노리 키안티 클라시코 리제르바",
           "eng": "Villa Antinori Chianti Classico Riserva",
           "price": "100.",
-          "region": "이탈리아 > 토스카나 > 끼안티 클라시코 | 산지오베제90%, 카버네 소비뇽10%",
+          "region": "이탈리아 > 토스카나 > 키안티 클라시코 | 산지오베제90%, 카버네 소비뇽10%",
           "desc_kor": "체리와 자두 향에 오크와 타박 향이 어우러진 전통적 토스카나 와인. 탄탄한 구조와 긴 여운이 돋보이는 리제르바.",
           "desc_eng": "A traditional Tuscan wine with aromas of cherry and plum intertwined with oak and tobacco notes. This Riserva stands out for its solid structure and long-lasting finish."
         },
@@ -230,7 +230,7 @@
           "eng": "Carmel Road Monterey Pinot Noir",
           "price": "100.",
           "region": "미국 > 캘리포니아 > 몬터레이 | 피노누아100%",
-          "desc_kor": "부드러운 라즈베리와 체리 향에 은은한 삼나무 뉘앙스가 감도는, 캘리포니아 스타일의 실키한 피노 누아.",
+          "desc_kor": "부드러운 라즈베리와 체리 향에 은은한 삼나무 뉘앙스가 감도는, 캘리포니아 스타일의 실키한 피노누아.",
           "desc_eng": "A silky California-style Pinot Noir with soft raspberry and cherry aromas, subtly infused with cedar nuances."
         },
         {
@@ -253,7 +253,7 @@
           "kor": "도멘 폴 프리외르 상세르 루즈",
           "eng": "Domaine Paul Prieur Sancerre Rouge",
           "price": "140.",
-          "region": "프랑스 > 루아르 > 상세르 | 피노누아 100%",
+          "region": "프랑스 > 루아르 > 상세르 | 피노누아100%",
           "desc_kor": "싱그러운 붉은 과일이 예쁘게 피어오르며, 입안에서 은은한 질감 그리고 마신 후 긴 피니쉬를 즐길 수 있는 와인.",
           "desc_eng": "A wine with vibrant red fruit notes that beautifully unfold, offering a subtle texture on the palate and a long finish."
         },
@@ -262,7 +262,7 @@
           "eng": "Marie-Neige & Thierry Glantenay Bourgogne Côte d'Or Pinot Noir",
           "price": "160.",
           "region": "프랑스 > 부르고뉴 > 꼬뜨 도르 | 피노누아100%",
-          "desc_kor": "우아하고 정교한 레드 와인으로 유기농 방식으로 재배된 오래된 피노 누아 포도나무에서 수확한 포도를 사용하여, 전통적인 방식으로 양조된 와인.",
+          "desc_kor": "우아하고 정교한 레드 와인으로 유기농 방식으로 재배된 오래된 피노누아 포도나무에서 수확한 포도를 사용하여, 전통적인 방식으로 양조된 와인.",
           "desc_eng": "An elegant and refined red wine crafted using grapes harvested from old Pinot Noir vines grown organically, and produced through traditional winemaking methods."
         },
         {
@@ -278,7 +278,7 @@
           "eng": "Domaine Patrick Javillier Savigny-lès-Beaune Rouge \"Les Grands Liards\"",
           "price": "180.",
           "region": "프랑스 > 부르고뉴 | 피노누아100%",
-          "desc_kor": "섬세한 체리와 붉은 과실 향, 부드러운 탄닌과 균형 잡힌 산미가 조화를 이루는 우아한 피노 누아.",
+          "desc_kor": "섬세한 체리와 붉은 과실 향, 부드러운 탄닌과 균형 잡힌 산미가 조화를 이루는 우아한 피노누아.",
           "desc_eng": "Elegant Pinot Noir with delicate cherry and red fruit aromas, soft tannins, and balanced acidity."
         },
         {
@@ -294,7 +294,7 @@
           "eng": "Domaine Isabelle Lippe Gevrey-Chambertin Champ",
           "price": "220.",
           "region": "프랑스 > 부르고뉴 > 꼬뜨 드 뉘 | 피노누아100%",
-          "desc_kor": "진한 블랙 체리와 가죽, 삼나무 향이 중후하게 펼쳐지는 정제된 쥬브레 샹베르탱. 숙성 잠재력도 뛰어난 와인.",
+          "desc_kor": "진한 블랙 체리와 가죽, 삼나무 향이 중후하게 펼쳐지는 정제된 지브리 샹베르땡. 숙성 잠재력도 뛰어난 와인.",
           "desc_eng": "A refined Gevrey-Chambertin with deep aromas of black cherry, leather, and cedar, offering a rich presence and excellent aging potential."
         },
         {
@@ -310,7 +310,7 @@
           "eng": "Domaine Chavy-Chouet Pommard 1er Cru \"Les Chanlins\"",
           "price": "380.",
           "region": "프랑스 > 부르고뉴 > 뽀마르 | 피노누아100%",
-          "desc_kor": "검붉은 베리와 스파이스, 땅내음이 복합적으로 어우러진 클래식 부르고뉴 피노 누아. 깊이와 구조가 뛰어나며 단일밭에서 재배된 피노누아로 만들어진 와인.",
+          "desc_kor": "검붉은 베리와 스파이스, 땅내음이 복합적으로 어우러진 클래식 부르고뉴 피노누아. 깊이와 구조가 뛰어나며 단일밭에서 재배된 피노누아로 만들어진 와인.",
           "desc_eng": "A classic Burgundy Pinot Noir featuring a complex blend of dark berries, spices, and earthy notes. This wine, made from single-vineyard Pinot Noir grapes, boasts exceptional depth and structure."
         },
         {
@@ -318,7 +318,7 @@
           "eng": "Domaine Gachot-Monot Chambolle-Musigny 1er Cru Les Combottes",
           "price": "590.",
           "region": "프랑스 > 부르고뉴 > 프리미에 크뤼 | 피노누아100%",
-          "desc_kor": "집중도 있는 과실 표현력, 샹볼 뮤지니 마을 고유의 숲 뉘앙스, 그리고 입안에서 복합미를 여지없이 느낄 수 있는 와인.",
+          "desc_kor": "집중도 있는 과실 표현력, 샹볼 뮈지니 마을 고유의 숲 뉘앙스, 그리고 입안에서 복합미를 여지없이 느낄 수 있는 와인.",
           "desc_eng": "A wine that offers focused fruit expression, the distinctive forest nuances of the village of Chambolle-Musigny, and a complexity that is unmistakably evident on the palate."
         }
       ]
@@ -355,11 +355,11 @@
           "eng": "Schoenheitz Crémant d'Alsace Mémoire des Granites NV",
           "price": "110.",
           "region": "프랑스 > 알자스 | 피노블랑50%, 오세루아30%, 피노그리20%",
-          "desc_kor": "피노 옥세루아와 피노 누아 블렌딩, 61개월 병입 숙성. 부드러운 버블과 과실미, 풍부한 미네랄과 산도가 조화를 이루는 크레망.",
+          "desc_kor": "피노 옥세루아와 피노누아 블렌딩, 61개월 병입 숙성. 부드러운 버블과 과실미, 풍부한 미네랄과 산도가 조화를 이루는 크레망.",
           "desc_eng": "A blend of Pinot Auxerrois and Pinot Noir, aged 61 months on lees. Fine bubbles, vibrant fruit, and a balanced minerality and acidity."
         },
         {
-          "kor": "까델 보스코 프란치아코르타 퀴베 엑스트라 브뤼",
+          "kor": "까델 보스코 프란치아코르타 뀌베 엑스트라 브뤼",
           "eng": "Ca' del Bosco Cuvée Prestige Extra Brut",
           "price": "130.",
           "region": "이탈리아 > 프란치아코르타 | 샤르도네75%, 피노 비앙코10%, 피노 네로15%",
@@ -395,7 +395,7 @@
           "eng": "Dom Pérignon",
           "price": "580.",
           "region": "프랑스 > 샹파뉴 | 샤르도네50%, 피노누아50%",
-          "desc_kor": "주로 피노 누아와 샤르도네 두 가지 포도로만 만든 빈티지 샴페인으로, 피노 누아가 바디와 풍미를, 샤르도네가 신선함과 우아함을 책임지는 와인.",
+          "desc_kor": "주로 피노누아와 샤르도네 두 가지 포도로만 만든 빈티지 샴페인으로, 피노누아가 바디와 풍미를, 샤르도네가 신선함과 우아함을 책임지는 와인.",
           "desc_eng": "A vintage Champagne made mainly from two grape varieties, Pinot Noir and Chardonnay, where Pinot Noir provides body and flavor, and Chardonnay delivers freshness and elegance."
         },
         {
@@ -407,10 +407,10 @@
           "desc_eng": "A top-tier Champagne featuring aromas of pineapple, spice, and nuts, harmonized with a creamy texture, showcasing extended aging and elegant sophistication."
         },
         {
-          "kor": "크룩 그랑 퀴베",
+          "kor": "크룩 그랑 뀌베",
           "eng": "Krug Grande Cuvée",
           "price": "680.",
-          "region": "프랑스 > 샹파뉴 크룩 | 피노누아45%, 샤르도네39%, 피노 뫼니에 16%",
+          "region": "프랑스 > 샹파뉴 크룩 | 피노누아45%, 샤르도네39%, 피노 뫼니에16%",
           "desc_kor": "풍부한 구운 브리오슈와 견과류, 잘 익은 과실의 복합적인 향, 길고 우아한 피니시가 돋보이는 최고급 샴페인.",
           "desc_eng": "Prestigious Champagne with complex aromas of brioche, nuts, and ripe fruits, offering richness, elegance, and a long refined finish."
         }
@@ -423,7 +423,7 @@
           "kor": "피에르 샤방 메를로 논알콜",
           "eng": "Pierre Zéro Merlot (Non-Alcoholic)",
           "price": "65.",
-          "region": "프랑스 | 메를로 100%",
+          "region": "프랑스 | 메를로100%",
           "desc_kor": "붉은 과일 향이 신선하게 피어나는 산뜻한 무알콜 레드 와인.",
           "desc_eng": "A fresh non-alcoholic red wine with gentle red fruit aromas."
         },
@@ -431,7 +431,7 @@
           "kor": "피에르 샤방 샤르도네 논알콜",
           "eng": "Pierre Zéro Chardonnay (Non-Alcoholic)",
           "price": "65.",
-          "region": "프랑스 | 샤르도네 100%",
+          "region": "프랑스 | 샤르도네100%",
           "desc_kor": "열대 과일과 복숭아, 꽃 향이 어우러진 신선한 무알콜 화이트 와인.",
           "desc_eng": "A fresh non-alcoholic white wine with tropical fruit, peach and floral aromas."
         },
@@ -439,7 +439,7 @@
           "kor": "피에르 샤방 시그니처 논알콜 (스파클링)",
           "eng": "Pierre Zéro Signature Chardonnay (Sparkling / Non-Alcoholic)",
           "price": "70.",
-          "region": "프랑스 | 샤르도네 100%",
+          "region": "프랑스 | 샤르도네100%",
           "desc_kor": "섬세한 버블에 시트러스와 사과 풍미가 이어지는 무알콜 스파클링 와인.",
           "desc_eng": "A non-alcoholic sparkling wine with delicate bubbles, citrus and apple notes."
         }
