@@ -130,21 +130,16 @@ PAGES = {
     ],
     # 와인은 섹션당 항목이 많아 한 섹션이 한 페이지에 안 들어간다. 끊는 위치를
     # 여기에 명시해서 앞쪽에 한 종을 추가해도 뒤 페이지가 밀리지 않게 한다.
-    # 2026-10-27 요청: 섹션은 페이지 중간에서 시작하지 않고 항상 새 페이지 맨
-    # 위에서 시작한다 (섹션당 2페이지, 6페이지 유지). 그래서 화이트/레드 페이지는
-    # item_gap 을 기본 16 보다 좁혔다.
-    # 2026-11-23: 인쇄본을 1, 6페이지만 다시 뽑도록 추가 항목을 해당 페이지 안에서
-    # 흡수했다 (1페이지 11종, 6페이지 논알콜 3종). 2~5페이지는 그대로 둘 것.
-    # 2026-11-24: 11-17 인쇄본 모양을 최대한 유지하라는 요청으로 추가 4종 설명을
-    # 한 줄로 줄이고 간격은 넘치지 않는 최대값(1페이지 6, 6페이지 20)으로 맞췄다.
+    # 2026-11-28: 10-27 재배치는 인쇄되지 않아 이전 구성(섹션을 페이지 사이로 이어
+    # 흘림, item_gap 16)으로 되돌리고 이 상태로 전체 재인쇄했다. 이 배열이 기준이다.
     'wine': [
-        {'sections': [('WHITE WINE', 0, 11)], 'item_gap': 6},
-        {'sections': [('WHITE WINE', 11, None, False)], 'item_gap': 14},
-        {'sections': [('RED WINE', 0, 9)], 'item_gap': 14},
-        {'sections': [('RED WINE', 9, None, False)], 'item_gap': 14},
-        {'sections': [('SPARKLING WINE', 0, 6)], 'item_gap': 50},
-        {'sections': [('SPARKLING WINE', 6, None, False), 'NON-ALCOHOLIC', 'HOUSE WINE'],
-         'item_gap': 20},
+        {'sections': [('WHITE WINE', 0, 9)], 'item_gap': 16},
+        {'sections': [('WHITE WINE', 9, 17, False)], 'item_gap': 16},
+        {'sections': [('WHITE WINE', 17, None, False), ('RED WINE', 0, 5)], 'item_gap': 16},
+        {'sections': [('RED WINE', 5, 14, False)], 'item_gap': 16},
+        {'sections': [('RED WINE', 14, None, False), ('SPARKLING WINE', 0, 4)], 'item_gap': 16},
+        {'sections': [('SPARKLING WINE', 4, None, False), 'NON-ALCOHOLIC', 'HOUSE WINE'],
+         'item_gap': 8},
     ],
 }
 
