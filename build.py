@@ -432,7 +432,7 @@ def build_wine(out_name):
     print('saved', out_name)
 
 
-def build_course(key, out_name, item_gap=0):
+def build_course(key, out_name, item_gap=0, head_gap=26):
     """코스 메뉴 (A5, 가운데 정렬). item_gap 은 한글 메뉴명 줄 위 간격(pt)."""
     data = json.load(open(os.path.join(DATA, key + '.json'), encoding='utf-8'))
     doc = docx.Document()
@@ -446,7 +446,7 @@ def build_course(key, out_name, item_gap=0):
     n.font.name = STYLE['font_kor']
     n.element.rPr.rFonts.set(qn('w:eastAsia'), STYLE['font_kor'])
 
-    heads = {'STARTER', 'PASTA', 'MAIN', 'DESSERT'}
+    heads = {'AMUSE-BOUCHE', 'STARTER', 'PASTA', 'MAIN', 'DESSERT'}
 
     def put(text, size, *, font=None, bold=False, before=0, after=0, color=None,
             small=None):
@@ -479,7 +479,7 @@ def build_course(key, out_name, item_gap=0):
             ln, small = ln[0], ln[1]
         if ln in heads:
             # 코스 섹션 사이는 한 줄 더 띄운다 (2026-07-29 요청). 12 -> 26
-            put(ln, 12, font=STYLE['font_head'], before=26, after=6)
+            put(ln, 12, font=STYLE['font_head'], before=head_gap, after=6)
         elif ln in ('or', 'and'):
             # 'and' 는 식전빵과 비프타르타르 사이 간격/연결 표시 (2026-08-17 요청)
             put(ln, 8, color=STYLE['gray'], before=1, after=1)
@@ -676,5 +676,6 @@ if __name__ == '__main__':
     build_course('course', '페피트 런치 코스메뉴.docx')
     # 섹션 헤더 없이 7코스만 있어 A5 한 장을 채우도록 간격을 넓힌다
     build_course('tasting', '페피트 청담 테이스팅 코스 메뉴판.docx', item_gap=30)
-    build_course('sharing', '페피트 셰어링 디너 코스메뉴.docx')
+    # AMUSE-BOUCHE 추가(2026-11-28)로 넘쳐서 섹션 간격만 줄여 1페이지 유지
+    build_course('sharing', '페피트 셰어링 디너 코스메뉴.docx', head_gap=18)
     build_whisky('페피트 위스키 메뉴판.docx')
