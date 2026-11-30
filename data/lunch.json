@@ -52,6 +52,13 @@
       "name": "PASTA",
       "items": [
         {
+          "kor": "봉골레 파스타",
+          "eng": "Vongole Pasta",
+          "price": "28.",
+          "desc_kor": "생합, 조개스톡, 애호박, 유즈코쇼",
+          "desc_eng": "Clam, clam stock, zucchini, yuzu kosho"
+        },
+        {
           "kor": "홍새우 파스타",
           "eng": "Red Shrimp Pasta",
           "price": "28.",

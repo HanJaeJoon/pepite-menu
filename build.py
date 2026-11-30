@@ -124,7 +124,7 @@ PAGES = {
     ],
     # 런치는 항목이 많아 2페이지에 넣으려면 기본 9pt 보다 좁혀야 한다.
     'lunch': [
-        {'sections': ['STARTER', 'PASTA'], 'item_gap': 6},                     # 6+4항목
+        {'sections': ['STARTER', 'PASTA'], 'item_gap': 3},                     # 6+5항목
         {'sections': ['MAIN', 'MEAL', 'DESSERT', 'SIDE', 'DRINKS'],
          'item_gap': 6},                                                       # 3+1+2+1+2항목
     ],
